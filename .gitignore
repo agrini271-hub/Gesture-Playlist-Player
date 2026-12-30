@@ -1,0 +1,13 @@
+
+# Python virtual environment
+venv/
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Private configuration
+.env
+
+# Personal music files
+playlist_songs/*.mp3
